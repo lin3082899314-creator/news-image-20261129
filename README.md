@@ -1,8 +1,8 @@
 # news-image-20261129
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261129)
-[![rank](https://img.shields.io/badge/rank-top_50-green)](https://make.fun/bounty/news-image-20261129)
-[![reward](https://img.shields.io/badge/reward-%24100-gold)](https://make.fun/bounty/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/lin3082899314-creator/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/lin3082899314-creator/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 Entry for the make.fun bounty [“Sum up 29 November's world news in one image”](https://make.fun/bounty/news-image-20261129) — $100, 50 places paid.
 
